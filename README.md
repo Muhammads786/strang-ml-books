@@ -122,11 +122,11 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Tested with Python 3.13, NumPy 2.5.3, SciPy 1.18.1, SymPy 1.14.0 and pandas 3.0.5. Newer versions should work; the last digits of values near round-off (around 10⁻¹⁵) can differ between machines.
+Tested with Python 3.13, NumPy 2.5.3, SciPy 1.18.1, SymPy 1.14.0 and pandas 3.0.5. Newer versions should work. Values at round-off level (tiny errors around 10⁻¹⁵, or checks printed as "under 1e-14") can differ in their last digits from machine to machine; where a raw number would be pure rounding noise, such as the condition number of a singular matrix, the notebooks print a stable statement instead ("over 1e15 (singular)").
 
 ## Checking the notebooks against the books
 
-The workflow [`notebooks.yml`](.github/workflows/notebooks.yml) runs on every push, on pull requests, once a month, and on demand. For each book it installs `requirements.txt` on Python 3.13, re-runs every notebook top to bottom in a fresh kernel, and compares each printed output with the output saved in the notebook, which is the output printed in the book. A notebook fails if a cell raises an error or prints something different. Timings are skipped, and numbers may differ only at round-off level (six significant figures, or within 1e-9). A few cells print values that depend on the machine's maths library (for example the condition number of a singular matrix); they are listed in [`tools/known_machine_dependent.txt`](tools/known_machine_dependent.txt), reported as warnings, and fixed in the next book revision.
+The workflow [`notebooks.yml`](.github/workflows/notebooks.yml) runs on every push, on pull requests, once a month, and on demand. For each book it installs `requirements.txt` on Python 3.13, re-runs every notebook top to bottom in a fresh kernel, and compares each printed output with the output saved in the notebook, which is the output printed in the book. A notebook fails if a cell raises an error or prints something different. Timings are skipped, and numbers may differ only at round-off level (six significant figures, or within 1e-9). If a cell is ever found to print a value that depends on the machine's maths library, it is listed in [`tools/known_machine_dependent.txt`](tools/known_machine_dependent.txt) and reported as a warning until the book is fixed; the list is currently empty.
 
 To run the same check locally:
 

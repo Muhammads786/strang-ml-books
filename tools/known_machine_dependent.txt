@@ -3,8 +3,3 @@
 # book fix waiting for the series revision (print a stable summary, such as
 # "over 1e15 (singular)", instead of raw round-off). Remove a line once fixed.
 # notebook | start of the cell title | what varies
-linear-algebra/ch01.ipynb | 8 · Redundant features | condition number of a singular matrix
-linear-algebra/ch02.ipynb | 6 · When elimination fails | condition number and residual of a singular solve
-linear-algebra/ch03.ipynb | 9 · ML: solve, don't invert | residual of inv() on a near-singular matrix
-linear-algebra/ch06.ipynb | 9 · Case: the duo box | solve with a singular recipe matrix
-linear-algebra/ch17.ipynb | 7 · ML: least squares by QR | solve errors of an ill-conditioned system
