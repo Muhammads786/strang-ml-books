@@ -126,7 +126,7 @@ Tested with Python 3.13, NumPy 2.5.3, SciPy 1.18.1, SymPy 1.14.0 and pandas 3.0.
 
 ## Checking the notebooks against the books
 
-The workflow [`notebooks.yml`](.github/workflows/notebooks.yml) runs on every push, on pull requests, once a month, and on demand. For each book it installs `requirements.txt` on Python 3.13, re-runs every notebook top to bottom in a fresh kernel, and compares each printed output with the output saved in the notebook, which is the output printed in the book. A notebook fails if a cell raises an error or prints something different. Timings are skipped, and numbers may differ only at round-off level (six significant figures, or within 1e-9).
+The workflow [`notebooks.yml`](.github/workflows/notebooks.yml) runs on every push, on pull requests, once a month, and on demand. For each book it installs `requirements.txt` on Python 3.13, re-runs every notebook top to bottom in a fresh kernel, and compares each printed output with the output saved in the notebook, which is the output printed in the book. A notebook fails if a cell raises an error or prints something different. Timings are skipped, and numbers may differ only at round-off level (six significant figures, or within 1e-9). A few cells print values that depend on the machine's maths library (for example the condition number of a singular matrix); they are listed in [`tools/known_machine_dependent.txt`](tools/known_machine_dependent.txt), reported as warnings, and fixed in the next book revision.
 
 To run the same check locally:
 

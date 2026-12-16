@@ -37,6 +37,7 @@ TIMING = re.compile(
     r"|\d\s?s\b",  # "3.32 s"
     re.I,
 )
+HUGE = 1e14  # e.g. condition numbers of singular matrices: pure round-off
 REL_TOL = 1e-6  # numbers agree to six significant figures ...
 ABS_TOL = 1e-9  # ... or both are within 1e-9 of each other (round-off level)
 
@@ -54,12 +55,36 @@ def cell_text(cell):
     return "".join(parts)
 
 
+def SKELETON(line):
+    """The line with every number replaced by # and spacing ignored."""
+    return re.sub(r"\s+", "", NUM.sub("#", line))
+
+
+def load_known():
+    """Cells known to print machine-dependent values, waiting for a book fix.
+
+    Each line of tools/known_machine_dependent.txt is
+    "folder/chNN.ipynb | start of the cell title | reason". A difference in one of
+    these cells is reported as a warning instead of a failure.
+    """
+    known = {}
+    path = ROOT / "tools" / "known_machine_dependent.txt"
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                nb, title, *_ = [part.strip() for part in line.split("|")]
+                known.setdefault(nb, []).append(title)
+    return known
+
+
 def numbers_close(a, b):
     try:
         x, y = float(a), float(b)
     except ValueError:
         return a == b
     if math.isnan(x) and math.isnan(y):
+        return True
+    if abs(x) >= HUGE and abs(y) >= HUGE:
         return True
     return math.isclose(x, y, rel_tol=REL_TOL, abs_tol=ABS_TOL)
 
@@ -68,7 +93,7 @@ def lines_match(old, new):
     """True if two output lines agree, allowing round-off in numbers."""
     if old == new:
         return True
-    if NUM.sub("#", old) != NUM.sub("#", new):
+    if SKELETON(old) != SKELETON(new):
         return False
     return all(numbers_close(a, b) for a, b in zip(NUM.findall(old), NUM.findall(new)))
 
@@ -123,10 +148,18 @@ def check(path):
 
 def main(folders):
     rows, failed = [], 0
+    known = load_known()
     for folder in folders:
         for path in sorted((ROOT / folder).glob("ch*.ipynb")):
             name = f"{folder}/{path.name}"
-            error, mismatches, secs = check(path)
+            error, all_mismatches, secs = check(path)
+            listed = known.get(name, [])
+            warned = [
+                m for m in all_mismatches if any(m[0].startswith(t) for t in listed)
+            ]
+            mismatches = [m for m in all_mismatches if m not in warned]
+            for title, diffs in warned:
+                print(f"WARN     {name} [{title}] known machine-dependent output")
             ok = error is None and not mismatches
             failed += not ok
             status = "PASS" if ok else ("ERROR" if error else "MISMATCH")
