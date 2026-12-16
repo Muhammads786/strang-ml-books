@@ -130,9 +130,9 @@ Tested with Python 3.13, NumPy 2.5.3, SciPy 1.18.1, SymPy 1.14.0 and pandas 3.0.
 
 Published by Alghani Innotech.
 
-### Matrix Methods for Machine Learning, Volume 3B (in progress)
+### Matrix Methods for Machine Learning, Volume 3B (review draft)
 
-Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/): optimisation and deep learning. Chapters 13–16 are our own. 10 notebooks in [`matrix-methods-3b/`](matrix-methods-3b/).
+Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/): optimisation and deep learning. Chapters 13–16 are our own. 16 notebooks in [`matrix-methods-3b/`](matrix-methods-3b/).
 
 | Chapter | Notebook | Colab |
 |---|---|---|
@@ -143,7 +143,13 @@ Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in
 | 5 | [ch05.ipynb](matrix-methods-3b/ch05.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch05.ipynb) |
 | 6 | [ch06.ipynb](matrix-methods-3b/ch06.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch06.ipynb) |
 | 7 | [ch07.ipynb](matrix-methods-3b/ch07.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch07.ipynb) |
+| 8 | [ch08.ipynb](matrix-methods-3b/ch08.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch08.ipynb) |
+| 9 | [ch09.ipynb](matrix-methods-3b/ch09.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch09.ipynb) |
+| 10 | [ch10.ipynb](matrix-methods-3b/ch10.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch10.ipynb) |
+| 11 | [ch11.ipynb](matrix-methods-3b/ch11.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch11.ipynb) |
+| 12 | [ch12.ipynb](matrix-methods-3b/ch12.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch12.ipynb) |
 | 13 | [ch13.ipynb](matrix-methods-3b/ch13.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch13.ipynb) |
 | 14 | [ch14.ipynb](matrix-methods-3b/ch14.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch14.ipynb) |
 | 15 | [ch15.ipynb](matrix-methods-3b/ch15.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch15.ipynb) |
+| 16 | [ch16.ipynb](matrix-methods-3b/ch16.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch16.ipynb) |
 
