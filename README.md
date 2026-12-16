@@ -81,9 +81,9 @@ Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare RES.18-005 Highlights of
 | 25 | [ch25.ipynb](calculus/ch25.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/calculus/ch25.ipynb) |
 | 26 | [ch26.ipynb](calculus/ch26.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/calculus/ch26.ipynb) |
 
-### Matrix Methods for Machine Learning, Volume 3A (in progress)
+### Matrix Methods for Machine Learning, Volume 3A (review draft)
 
-Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/). 17 notebooks in [`matrix-methods-3a/`](matrix-methods-3a/).
+Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/). 23 notebooks in [`matrix-methods-3a/`](matrix-methods-3a/).
 
 | Chapter | Notebook | Colab |
 |---|---|---|
@@ -104,6 +104,12 @@ Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in
 | 15 | [ch15.ipynb](matrix-methods-3a/ch15.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch15.ipynb) |
 | 16 | [ch16.ipynb](matrix-methods-3a/ch16.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch16.ipynb) |
 | 17 | [ch17.ipynb](matrix-methods-3a/ch17.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch17.ipynb) |
+| 18 | [ch18.ipynb](matrix-methods-3a/ch18.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch18.ipynb) |
+| 19 | [ch19.ipynb](matrix-methods-3a/ch19.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch19.ipynb) |
+| 20 | [ch20.ipynb](matrix-methods-3a/ch20.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch20.ipynb) |
+| 21 | [ch21.ipynb](matrix-methods-3a/ch21.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch21.ipynb) |
+| 22 | [ch22.ipynb](matrix-methods-3a/ch22.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch22.ipynb) |
+| 23 | [ch23.ipynb](matrix-methods-3a/ch23.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch23.ipynb) |
 
 ## Running locally
 
