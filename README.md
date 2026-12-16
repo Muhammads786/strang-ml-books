@@ -83,7 +83,7 @@ Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare RES.18-005 Highlights of
 
 ### Matrix Methods for Machine Learning, Volume 3A (in progress)
 
-Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/). 14 notebooks in [`matrix-methods-3a/`](matrix-methods-3a/).
+Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/). 17 notebooks in [`matrix-methods-3a/`](matrix-methods-3a/).
 
 | Chapter | Notebook | Colab |
 |---|---|---|
@@ -101,6 +101,9 @@ Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in
 | 12 | [ch12.ipynb](matrix-methods-3a/ch12.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch12.ipynb) |
 | 13 | [ch13.ipynb](matrix-methods-3a/ch13.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch13.ipynb) |
 | 14 | [ch14.ipynb](matrix-methods-3a/ch14.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch14.ipynb) |
+| 15 | [ch15.ipynb](matrix-methods-3a/ch15.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch15.ipynb) |
+| 16 | [ch16.ipynb](matrix-methods-3a/ch16.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch16.ipynb) |
+| 17 | [ch17.ipynb](matrix-methods-3a/ch17.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3a/ch17.ipynb) |
 
 ## Running locally
 
