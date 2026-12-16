@@ -1,5 +1,7 @@
 # Strang ML Maths Books: code labs
 
+[![Notebooks match the books](https://github.com/Muhammads786/strang-ml-books/actions/workflows/notebooks.yml/badge.svg)](https://github.com/Muhammads786/strang-ml-books/actions/workflows/notebooks.yml)
+
 Runnable notebooks for a free series of books that carry Prof. Gilbert Strang's MIT OpenCourseWare courses into machine learning. Each chapter of each book has one notebook: open it in Google Colab with the badge, or run it locally.
 
 **Run the cells of a notebook in order, top to bottom.** Later cells use variables and random numbers from earlier ones. Every output printed in the books came from running this code; timings vary by machine.
@@ -121,6 +123,18 @@ jupyter notebook
 ```
 
 Tested with Python 3.13, NumPy 2.5.3, SciPy 1.18.1, SymPy 1.14.0 and pandas 3.0.5. Newer versions should work; the last digits of values near round-off (around 10⁻¹⁵) can differ between machines.
+
+## Checking the notebooks against the books
+
+The workflow [`notebooks.yml`](.github/workflows/notebooks.yml) runs on every push, on pull requests, once a month, and on demand. For each book it installs `requirements.txt` on Python 3.13, re-runs every notebook top to bottom in a fresh kernel, and compares each printed output with the output saved in the notebook, which is the output printed in the book. A notebook fails if a cell raises an error or prints something different. Timings are skipped, and numbers may differ only at round-off level (six significant figures, or within 1e-9).
+
+To run the same check locally:
+
+```
+pip install -r requirements.txt
+python tools/check_notebooks.py                     # all books
+python tools/check_notebooks.py matrix-methods-3b   # one book
+```
 
 ## Licence
 

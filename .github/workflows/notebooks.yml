@@ -1,0 +1,41 @@
+# Re-runs every book notebook and checks that each output still matches the
+# output printed in the book (the outputs saved in the notebook).
+name: Notebooks match the books
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 1 * *" # monthly, to catch problems from package mirrors
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notebooks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rerun:
+    name: ${{ matrix.book }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        book: [linear-algebra, calculus, matrix-methods-3a, matrix-methods-3b]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install the pinned packages
+        run: pip install -r requirements.txt
+      - name: Re-run the notebooks and compare outputs with the book
+        env:
+          PYTHONHASHSEED: "0"
+          OMP_NUM_THREADS: "1"
+        run: python tools/check_notebooks.py ${{ matrix.book }}
