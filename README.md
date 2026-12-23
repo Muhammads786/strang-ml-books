@@ -148,6 +148,8 @@ Published by Alghani Innotech.
 
 Adapted from Prof. Gilbert Strang's [MIT OpenCourseWare 18.065 Matrix Methods in Data Analysis, Signal Processing, and Machine Learning (Spring 2018)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/): optimisation and deep learning. Chapters 13–16 are our own. 16 notebooks in [`matrix-methods-3b/`](matrix-methods-3b/).
 
+The last cell of Chapters 9, 13 and 15 is optional: it checks our code against PyTorch (`torch.autograd`, `torch.optim.Adam`, `scaled_dot_product_attention`). Colab already has PyTorch; locally, `pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu`. Without PyTorch the cell prints a skip message. CI installs the CPU build for Volume 3B.
+
 | Chapter | Notebook | Colab |
 |---|---|---|
 | 1 | [ch01.ipynb](matrix-methods-3b/ch01.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch01.ipynb) |
