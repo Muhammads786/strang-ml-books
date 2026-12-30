@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        book: [linear-algebra, calculus, matrix-methods-3a, matrix-methods-3b]
+        book: [linear-algebra, calculus, matrix-methods-3a, matrix-methods-3b, probability]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

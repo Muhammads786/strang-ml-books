@@ -2,7 +2,7 @@
 
 [![Notebooks match the books](https://github.com/Muhammads786/strang-ml-books/actions/workflows/notebooks.yml/badge.svg)](https://github.com/Muhammads786/strang-ml-books/actions/workflows/notebooks.yml)
 
-Runnable notebooks for a free series of books that carry Prof. Gilbert Strang's MIT OpenCourseWare courses into machine learning. Each chapter of each book has one notebook: open it in Google Colab with the badge, or run it locally.
+Runnable notebooks for a free series of books, Mathematics for Machine Learning and AI, that carry open MIT OpenCourseWare courses (Prof. Gilbert Strang's, and from Volume 4 Prof. John Tsitsiklis's) into machine learning. Each chapter of each book has one notebook: open it in Google Colab with the badge, or run it locally.
 
 **Run the cells of a notebook in order, top to bottom.** Later cells use variables and random numbers from earlier ones. Every output printed in the books came from running this code; timings vary by machine.
 
@@ -168,4 +168,36 @@ In Volume 3B the last cell of Chapters 9, 13 and 15 is optional (in Calculus, th
 | 14 | [ch14.ipynb](matrix-methods-3b/ch14.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch14.ipynb) |
 | 15 | [ch15.ipynb](matrix-methods-3b/ch15.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch15.ipynb) |
 | 16 | [ch16.ipynb](matrix-methods-3b/ch16.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/matrix-methods-3b/ch16.ipynb) |
+
+### Probability for Machine Learning, Volume 4 (review draft)
+
+Adapted from Prof. John Tsitsiklis's [MIT OpenCourseWare 6.041SC Probabilistic Systems Analysis and Applied Probability (Fall 2013)](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/). Not endorsed by MIT or Prof. Tsitsiklis. 25 notebooks in [`probability/`](probability/).
+
+| Chapter | Notebook | Colab |
+|---|---|---|
+| 1 | [ch01.ipynb](probability/ch01.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch01.ipynb) |
+| 2 | [ch02.ipynb](probability/ch02.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch02.ipynb) |
+| 3 | [ch03.ipynb](probability/ch03.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch03.ipynb) |
+| 4 | [ch04.ipynb](probability/ch04.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch04.ipynb) |
+| 5 | [ch05.ipynb](probability/ch05.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch05.ipynb) |
+| 6 | [ch06.ipynb](probability/ch06.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch06.ipynb) |
+| 7 | [ch07.ipynb](probability/ch07.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch07.ipynb) |
+| 8 | [ch08.ipynb](probability/ch08.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch08.ipynb) |
+| 9 | [ch09.ipynb](probability/ch09.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch09.ipynb) |
+| 10 | [ch10.ipynb](probability/ch10.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch10.ipynb) |
+| 11 | [ch11.ipynb](probability/ch11.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch11.ipynb) |
+| 12 | [ch12.ipynb](probability/ch12.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch12.ipynb) |
+| 13 | [ch13.ipynb](probability/ch13.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch13.ipynb) |
+| 14 | [ch14.ipynb](probability/ch14.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch14.ipynb) |
+| 15 | [ch15.ipynb](probability/ch15.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch15.ipynb) |
+| 16 | [ch16.ipynb](probability/ch16.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch16.ipynb) |
+| 17 | [ch17.ipynb](probability/ch17.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch17.ipynb) |
+| 18 | [ch18.ipynb](probability/ch18.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch18.ipynb) |
+| 19 | [ch19.ipynb](probability/ch19.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch19.ipynb) |
+| 20 | [ch20.ipynb](probability/ch20.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch20.ipynb) |
+| 21 | [ch21.ipynb](probability/ch21.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch21.ipynb) |
+| 22 | [ch22.ipynb](probability/ch22.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch22.ipynb) |
+| 23 | [ch23.ipynb](probability/ch23.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch23.ipynb) |
+| 24 | [ch24.ipynb](probability/ch24.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch24.ipynb) |
+| 25 | [ch25.ipynb](probability/ch25.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muhammads786/strang-ml-books/blob/main/probability/ch25.ipynb) |
 
